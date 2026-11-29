@@ -17,3 +17,6 @@ Terminal/komut satırı üzerinden çalışan, günlük hesaplamalar, dönüşü
 9. **Döviz Uygulaması:** Döviz çeviri veya kur işlemleri.
 10. **Sıcaklık Çevirme:** Sıcaklık birimleri arasında (örneğin Celsius, Fahrenheit, Kelvin) dönüştürme.
 0. **Çıkış:** Uygulamadan güvenli çıkış.
+
+<img width="219" height="280" alt="image" src="https://github.com/user-attachments/assets/e944e977-f98d-4cf2-b13c-086c4ac6d3f2" />
+

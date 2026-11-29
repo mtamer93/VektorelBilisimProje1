@@ -26,7 +26,7 @@ Bu proje, kullanıcıların temel matematiksel işlemleri ve bazı geometrik hes
 
 Uygulama, kullanıcıya numaralandırılmış bir menü sunar. Kullanıcı yapmak istediği işlemin numarasını girerek ilgili işlem bölümüne ulaşabilir.
 
-📋 Menü Seçenekleri
+📋 **Menü Seçenekleri**
 
 No	İşlem	Açıklama
 1	Toplama	Girilen sayıların toplamını hesaplar.

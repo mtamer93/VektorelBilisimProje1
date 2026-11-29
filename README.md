@@ -20,3 +20,26 @@ Terminal/komut satırı üzerinden çalışan, günlük hesaplamalar, dönüşü
 
 <img width="219" height="280" alt="image" src="https://github.com/user-attachments/assets/e944e977-f98d-4cf2-b13c-086c4ac6d3f2" />
 
+Hesap Makinesi – İşlem Menüsü
+📌 Proje Hakkında
+Bu proje, kullanıcıların temel matematiksel işlemleri ve bazı geometrik hesaplamaları gerçekleştirebilmesi için hazırlanmış bir hesap makinesi uygulamasıdır.
+
+Uygulama, kullanıcıya numaralandırılmış bir menü sunar. Kullanıcı yapmak istediği işlemin numarasını girerek ilgili işlem bölümüne ulaşabilir.
+
+📋 Menü Seçenekleri
+
+No	İşlem	Açıklama
+1	Toplama	Girilen sayıların toplamını hesaplar.
+2	Çıkarma	Girilen sayılar arasındaki çıkarma işlemini gerçekleştirir.
+3	Çarpma	Girilen sayıların çarpımını hesaplar.
+4	Bölme	Girilen sayılar arasında bölme işlemi yapar.
+5	Üs Alma	Bir sayının belirtilen kuvvetini hesaplar.
+6	Karenin Alanı	Karenin bir kenar uzunluğuna göre alanını hesaplar.
+7	Karenin Çevresi	Karenin bir kenar uzunluğuna göre çevresini hesaplar.
+8	Dairenin Alanı	Dairenin yarıçapına göre alanını hesaplar.
+9	Dairenin Çevresi	Dairenin yarıçapına göre çevresini hesaplar.
+0	Ana Menü	Ana menüye geri dönülmesini sağlar.
+
+<img width="222" height="253" alt="Hesap Makinesi Menu" src="https://github.com/user-attachments/assets/c7314d5b-7d3e-4619-814b-2e720dfcd97a" />
+
+

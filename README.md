@@ -42,4 +42,33 @@ No	İşlem	Açıklama
 
 <img width="222" height="253" alt="Hesap Makinesi Menu" src="https://github.com/user-attachments/assets/c7314d5b-7d3e-4619-814b-2e720dfcd97a" />
 
+## Oyunlar Menüsü
+📌 Menü Hakkında
+Bu bölüm, hesap makinesi uygulamasına eklenen eğlence amaçlı oyunları içerir. Kullanıcı, menü üzerinden oynamak istediği oyunu numarasını girerek seçebilir.
 
+📋 **Menü Seçenekleri**
+
+No	Oyun	Açıklama
+1.	Sayı Tahmin Oyunu	Kullanıcının belirlenen sayıyı tahmin etmeye çalıştığı oyundur.
+2.	Taş Kağıt Makas	Kullanıcının taş, kağıt veya makas seçeneklerinden birini seçerek oynadığı oyundur.
+3.	Zar Atma Oyunu	Zar atma işlemi gerçekleştirilen şans oyunudur.
+4.	Kelime Tahmin Oyunu	Kullanıcının gizli kelimeyi tahmin etmeye çalıştığı oyundur.
+0.	Ana Menü	Oyunlar menüsünden çıkarak ana menüye dönülmesini sağlar.
+
+<img width="255" height="154" alt="Oyunlar Menu" src="https://github.com/user-attachments/assets/d0a04cee-9499-4330-b8b7-57d4379305ef" />
+
+## Şekil Çizdirme Menüsü
+📌 Menü Hakkında
+Bu bölümde, kullanıcının istediği seçeneğe göre konsol ekranına şekil çizer.
+
+📋 **Menü Seçenekleri**
+
+No	Şekil	Açıklama
+1.	Kare  Ekrana kare şekli çizer.
+2.	Dikdörtgen  Ekrana dikdörtgen çizer.
+3.	Üçgen  Ekrana üçgen çizer.
+4.	Ters Üçgen  Ekrana ters üçgen çizer.
+5.	Piramit  Ekrana piramit çizer.
+0.	Ana Menü	Şekil çizdirme menüsünden çıkarak ana menüye dönülmesini sağlar.
+
+<img width="231" height="171" alt="Sekil Cizdirme Menu" src="https://github.com/user-attachments/assets/ac449a7e-006c-439c-b2c7-9a1e73a0841f" />

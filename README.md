@@ -20,7 +20,7 @@ Terminal/komut satırı üzerinden çalışan, günlük hesaplamalar, dönüşü
 
 <img width="219" height="280" alt="image" src="https://github.com/user-attachments/assets/e944e977-f98d-4cf2-b13c-086c4ac6d3f2" />
 
-Hesap Makinesi – İşlem Menüsü
+## Hesap Makinesi – İşlem Menüsü
 📌 Proje Hakkında
 Bu proje, kullanıcıların temel matematiksel işlemleri ve bazı geometrik hesaplamaları gerçekleştirebilmesi için hazırlanmış bir hesap makinesi uygulamasıdır.
 

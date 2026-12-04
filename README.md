@@ -4,6 +4,8 @@
 
 Terminal/komut satırı üzerinden çalışan, günlük hesaplamalar, dönüşümler, küçük araçlar ve oyunları tek menüde toplayan etkileşimli bir Python konsol uygulamasıdır.
 
+Youtube Açıklama Videosu: https://youtu.be/GnyBkZ0wBkY
+
 ## Menü Özellikleri
 
 1. **Hesap Makinesi:** Temel matematiksel işlemlerin gerçekleştirilmesi.
